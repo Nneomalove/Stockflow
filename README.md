@@ -20,16 +20,4 @@ Inventory and sales management portfolio app using React, Node.js, Express and M
 
 First registered user becomes owner. Later registrations become staff. Owner can promote staff to manager on the Team page.
 
-## GitHub
-From the project root:
-```bash
-git init
-git add .
-git commit -m "Build StockFlow inventory management app"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/stockflow.git
-git push -u origin main
-```
-Do not commit `.env` files.
-
 This is a learning MVP, not production ERP/accounting software. Add tests, rate limiting, audit trails, backups, HTTPS and production secret management before deployment.
