@@ -1,0 +1,9 @@
+node_modules/\n.env\n.env.*\n!.env.example\ndist/\n.DS_Store\n
+
+node_modules/
+.env
+backend/.env
+frontend/.env
+dist/
+build/
+*.log
